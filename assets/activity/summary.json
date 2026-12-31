@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "login": "welcome2c",
-  "generated_at": "2026-12-30T03:32:13+00:00",
+  "generated_at": "2026-12-31T03:42:55+00:00",
   "period": {
     "type": "all_time",
     "from": null,
-    "to": "2026-12-30T03:32:13+00:00"
+    "to": "2026-12-31T03:42:55+00:00"
   },
   "scope": {
     "commits": "All-time unique commits authored by the account in owned non-fork default branches; public and private.",
@@ -13,11 +13,11 @@
     "languages": "Owned non-fork repository code bytes, excluding the profile repository; public and private.",
     "company_gitlab_included": false
   },
-  "commits": 236,
+  "commits": 237,
   "pull_requests": 76,
-  "commit_days": 81,
-  "owned_repositories": 33,
-  "public_repositories": 6,
+  "commit_days": 82,
+  "owned_repositories": 35,
+  "public_repositories": 7,
   "public_stars": 19,
   "weeks": [
     {
@@ -1442,7 +1442,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 0
+      "count": 1
     }
   ],
   "languages": [
@@ -1458,8 +1458,18 @@
     },
     {
       "name": "Swift",
-      "bytes": 2464170,
+      "bytes": 2706891,
       "color": "#F05138"
+    },
+    {
+      "name": "Python",
+      "bytes": 2436912,
+      "color": "#3572A5"
+    },
+    {
+      "name": "GDScript",
+      "bytes": 1599464,
+      "color": "#355570"
     },
     {
       "name": "Dart",
@@ -1468,13 +1478,8 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 348110,
+      "bytes": 467699,
       "color": "#f1e05a"
-    },
-    {
-      "name": "Python",
-      "bytes": 215328,
-      "color": "#3572A5"
     },
     {
       "name": "Java",
@@ -1483,17 +1488,22 @@
     },
     {
       "name": "HTML",
-      "bytes": 90257,
+      "bytes": 91715,
       "color": "#e34c26"
     },
     {
       "name": "CSS",
-      "bytes": 51089,
+      "bytes": 63623,
       "color": "#663399"
     },
     {
+      "name": "GDShader",
+      "bytes": 24634,
+      "color": "#478CBF"
+    },
+    {
       "name": "Shell",
-      "bytes": 19911,
+      "bytes": 23798,
       "color": "#89e051"
     },
     {
