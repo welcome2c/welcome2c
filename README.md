@@ -17,7 +17,7 @@
 
 <!-- activity-stats:start -->
 **GitHub 활동** · 전체 기간 작성 커밋 **237** · 생성 PR **76** · 소유 저장소 **35**\
-<sub>2027.01.01 집계 · 공개·비공개 합산 · 회사 GitLab 제외</sub>
+<sub>2027.01.02 집계 · 공개·비공개 합산 · 회사 GitLab 제외</sub>
 <!-- activity-stats:end -->
 
 ## 실무 경력
